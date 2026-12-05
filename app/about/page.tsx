@@ -51,7 +51,7 @@ export default function AboutPage() {
             <Reveal type="image" delay={200}>
               <div className="aspect-[4/5] relative overflow-hidden">
                 <ParallaxImage
-                  src="https://hebbkx1anhila5yf.public.blob.vercel-storage.com/IMG_4095-8xnoezBKlS3OmmtTBqxkHrTcBvUwyD.jpeg"
+                  src="/artwork/img_4095.jpeg"
                   alt="Children's artwork from Soulmira Art Studio"
                 />
               </div>

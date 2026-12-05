@@ -3,42 +3,42 @@ export const artworks = [
     id: 1,
     title: "Colorful Trees & Giraffes",
     year: "2024",
-    image: "https://hebbkx1anhila5yf.public.blob.vercel-storage.com/IMG_4102-dsprDE0TlYVk5sAnL50ShdQLQRDlHm.jpeg",
+    image: "/artwork/img_4102.jpeg",
     category: "Mixed Media"
   },
   {
     id: 2,
     title: "Kandinsky Circles",
     year: "2024",
-    image: "https://hebbkx1anhila5yf.public.blob.vercel-storage.com/IMG_2895-8kXykb05GZJ056tpS10L1DXQ6ih7q9.jpeg",
+    image: "/artwork/img_2895.jpeg",
     category: "Oil Pastels & Crayons"
   },
   {
     id: 3,
     title: "Portraits & Sunflowers",
     year: "2024",
-    image: "https://hebbkx1anhila5yf.public.blob.vercel-storage.com/IMG_4095-8xnoezBKlS3OmmtTBqxkHrTcBvUwyD.jpeg",
+    image: "/artwork/img_4095.jpeg",
     category: "Oil Pastels"
   },
   {
     id: 4,
     title: "Spring Creations",
     year: "2024",
-    image: "https://hebbkx1anhila5yf.public.blob.vercel-storage.com/IMG_9929-91BIHgJPbin7gCL2PUINJtOFWH2hPE.jpeg",
+    image: "/artwork/img_9929.jpeg",
     category: "Mixed Media"
   },
   {
     id: 5,
     title: "Apple Painting",
     year: "2024",
-    image: "https://hebbkx1anhila5yf.public.blob.vercel-storage.com/IMG_4092-cowRR15nsSaO2mBxQZzWnHmO1Tz6nz.jpeg",
+    image: "/artwork/img_4092.jpeg",
     category: "Acrylic Paint"
   },
   {
     id: 6,
     title: "Flower Vase Art",
     year: "2024",
-    image: "https://hebbkx1anhila5yf.public.blob.vercel-storage.com/IMG_4093-puSkI0a1F93Uy5Ikol7R9DI1qbDA5c.jpeg",
+    image: "/artwork/img_4093.jpeg",
     category: "Collage & Drawing"
   },
 ]
